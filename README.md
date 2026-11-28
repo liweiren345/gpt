@@ -4,6 +4,8 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 
 具体服务内容、价格、办理要求及售后规则，以网站实际展示为准。
 
+**充值交流群（QQ 群号 1128124707）**
+
 **官网入口：[https://prodclub.ai/r/H2H3TT](https://prodclub.ai/r/H2H3TT)**
 
 ## 操作演示
