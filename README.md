@@ -6,11 +6,11 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 
 **客服QQ：203763852**
 
-> **收藏！收藏！收藏！**
->
-> **官网地址：[https://prodclub.ai/r/H2H3TT](https://prodclub.ai/r/H2H3TT)**
->
-> **从这个专属链接进入，才能享受优惠价。**
+## 收藏！收藏！收藏！
+
+**官网地址：[https://prodclub.ai/r/H2H3TT](https://prodclub.ai/r/H2H3TT)**
+
+**从这个专属链接进入，才能享受优惠价。**
 
 ## 操作演示
 
