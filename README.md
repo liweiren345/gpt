@@ -14,6 +14,10 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 
 **优惠永久有效！** 如果发现价格不对，请重新从上方官网地址进入。
 
+## 价目表
+
+![ProdClub 价目表（Plus ¥128/月，Pro 5x ¥688/月，Pro 20x ¥1,146/月，Pro 50x ¥3,466/月，GPT 接码 ¥25/份）](assets/prodclub-price-list.png)
+
 ## 操作演示
 
 [打开官网观看 41 秒购买流程演示](https://prodclub.ai/r/H2H3TT)
