@@ -8,8 +8,6 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 
 **官网地址：[https://prodclub.ai/r/H2H3TT](https://prodclub.ai/r/H2H3TT)**
 
-<img src="assets/discount-link-note.png" alt="从这个专属链接进入，才能享受优惠价。" width="368">
-
 **优惠永久有效！** 如果发现价格不对，请重新从上方官网地址进入。
 
 ## 价目表
