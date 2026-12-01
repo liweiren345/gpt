@@ -27,8 +27,8 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
   <tbody>
     <tr><td align="center">ChatGPT Plus</td><td align="center">168/月</td><td align="center">128/月</td></tr>
     <tr><td align="center">ChatGPT Pro 5x</td><td align="center">800/月</td><td align="center">688/月</td></tr>
-    <tr><td align="center">ChatGPT Pro 20x</td><td align="center">1,588/月</td><td align="center">1,146/月</td></tr>
-    <tr><td align="center">ChatGPT Pro 50x</td><td align="center">4,300/月</td><td align="center">3,466/月</td></tr>
+    <tr><td align="center">ChatGPT Pro 20x</td><td align="center">1588/月</td><td align="center">1146/月</td></tr>
+    <tr><td align="center">ChatGPT Pro 50x</td><td align="center">4300/月</td><td align="center">3466/月</td></tr>
     <tr><td align="center">GPT 接码（美国）</td><td align="center">30/份</td><td align="center">25/份</td></tr>
   </tbody>
 </table>
