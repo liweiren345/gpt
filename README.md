@@ -2,9 +2,7 @@
 
 ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机号验证等服务，支持为用户自有账号办理订阅开通。用户可在网站查看套餐、选择服务并按提示下单，支持支付宝、USDT 等付款方式。 **客服QQ：203763852**
 
-## 切记！一定要收藏地址，从这个官网地址进去，才能享受优惠
-
-**官网地址：[https://prodclub.ai/r/H2H3TT](https://prodclub.ai/r/H2H3TT)**
+**官网地址：** [**https://prodclub.ai/r/H2H3TT**](https://prodclub.ai/r/H2H3TT)
 
 **优惠永久有效！** 如果发现价格不对，请重新从上方地址进入。
 
