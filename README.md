@@ -27,4 +27,6 @@ ProdClub 提供 ChatGPT Plus、Pro 订阅充值，以及 ChatGPT / Codex 手机�
 
 ## 充值帮助
 
-遇到充值问题，可以在 QQ 搜索群号 **1128124707** 加入「GPT交流群」。
+遇到充值问题，可以在 QQ 搜索群号 **1128124707**，或扫描下方二维码加入「GPT交流群」。
+
+<img src="assets/recharge-help-qq.png" alt="GPT 交流与售后群入群二维码，QQ群号 1128124707" width="360">
